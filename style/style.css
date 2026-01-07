@@ -159,16 +159,14 @@
     /* background: url("../images/watch.png");
     background-repeat: no-repeat; */
     background-image:
-    linear-gradient(
-      to right,
-      /* rgba(255, 140, 0, 1.0), */
-      rgba(241, 91, 34),
-      rgba(241, 91, 0, 0.1)
-    ),
-    url("../images/watch.png");
+        linear-gradient(to right,
+            /* rgba(255, 140, 0, 1.0), */
+            rgba(241, 91, 34),
+            rgba(241, 91, 0, 0.1)),
+        url("../images/watch.png");
 
-  background-size: cover;
-  background-position: center;
+    background-size: cover;
+    background-position: center;
     border-radius: 15px;
 }
 
@@ -186,4 +184,47 @@
     font-size: 40px;
     font-weight: bold;
     margin-bottom: 24px;
+}
+footer{
+    background-color: #151414;
+    padding: 130px 230px;
+    color:#F8F8F8;
+}
+.footer-continer{
+    display: flex;
+    gap: 331px;
+}
+.footer-info{
+    max-width: 485px;
+}
+.footer-info h2{
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.footer-info .email,.info,.phone{
+    font-size: 16px;
+    line-height: 26px;
+}
+.info{
+    margin-bottom: 24px;
+}
+.email{
+    margin-bottom: 16px;
+}
+.phone{
+    margin-bottom: 32px;
+}
+.footer-subscribe h4{
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 32px;
+}
+#email{
+    max-width: 325px;
+    padding: 21px 158px 22px 21px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 16px;
 }
