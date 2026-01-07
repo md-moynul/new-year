@@ -18,6 +18,16 @@
     font-weight: 600;
 }
 
+.btn-white {
+    padding: 21px 25px 20px 26px;
+    background-color: #FFFFFF;
+    color: #F15B22;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
 /* main style */
 .header {
     width: 100%;
@@ -110,28 +120,70 @@
     max-width: 1141px;
     margin: 0 auto;
     text-align: center;
+    margin-bottom: 130px;
 }
+
 .my-plan .heading h2 {
     color: #151414;
     font-size: 40px;
     font-weight: 900;
     margin-bottom: 57.5px;
 }
-.card-continer{
+
+.card-continer {
     display: flex;
     gap: 86px;
 
 }
-.card img{
+
+.card img {
     margin-bottom: 24px;
 }
-.card h3{
+
+.card h3 {
     color: #151414;
     font-size: 30px;
-    font-weight:bold ;
+    font-weight: bold;
     margin-bottom: 16px;
 }
-.card p{
+
+.card p {
     color: #737272;
     font-size: 25px;
+}
+
+.mindset {
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    /* background: url("../images/watch.png");
+    background-repeat: no-repeat; */
+    background-image:
+    linear-gradient(
+      to right,
+      /* rgba(255, 140, 0, 1.0), */
+      rgba(241, 91, 34),
+      rgba(241, 91, 0, 0.1)
+    ),
+    url("../images/watch.png");
+
+  background-size: cover;
+  background-position: center;
+    border-radius: 15px;
+}
+
+.mindset-ccontiner {
+    padding: 59px 64px;
+    margin-bottom: 130px;
+}
+
+.mindset-content-button {
+    max-width: 459px;
+}
+
+.mindset-content h2 {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 24px;
 }
