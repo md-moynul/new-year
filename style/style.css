@@ -1,13 +1,14 @@
-*{
+* {
     margin: 0;
     padding: 0;
 }
 
 .font-open-sans {
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
 }
-.btn-orange{
+
+.btn-orange {
     padding: 21px 25px 20px 26px;
     background-color: #F15B22;
     color: #FFFFFF;
@@ -16,81 +17,121 @@
     font-size: 20px;
     font-weight: 600;
 }
+
 /* main style */
-.header{
+.header {
     width: 100%;
     max-width: 1600px;
     padding-bottom: 160px;
-    
+
     text-align: end;
     background: url("../images/banner/banner1.png");
     background-repeat: no-repeat;
 }
-.header-continer{
-    margin:0 230px 0px auto ;
+
+.header-continer {
+    margin: 0 230px 0px auto;
     max-width: 525px;
     padding-top: 216px;
-    
-    
+
+
 }
-.header-continer h1{
+
+.header-continer h1 {
     color: #151414;
     font-size: 65px;
     font-weight: bold;
     margin-bottom: 24px;
 }
-.header-continer p{
+
+.header-continer p {
     font-size: 16px;
     line-height: 26px;
     color: #444343;
     margin-bottom: 32px;
 }
-.priveous-year{
+
+.priveous-year {
     width: 67%;
     max-width: 1072px;
     margin: 130px 322px 131px 206px;
 }
-.priveous-year-continer{
+
+.priveous-year-continer {
     display: flex;
     gap: 87px;
 }
-.priveous-year-continer .year-image{
+
+.priveous-year-continer .year-image {
     max-width: 569px;
     max-height: 723.3px;
 }
-.priveous-year-continer .year-content{
+
+.priveous-year-continer .year-content {
     margin-top: 239px;
     max-width: 416px;
 }
-.year-content h3{
+
+.year-content h3 {
     max-width: 288px;
     color: #151414;
     font-size: 40px;
     font-weight: 900;
     margin-bottom: 24px;
 }
-.year-content p{
+
+.year-content p {
     line-height: 26px;
     color: #444343;
     font-size: 16px;
     margin-bottom: 16px;
 }
-.year-content ul{
+
+.year-content ul {
     list-style-position: inside;
 
 }
 
 .year-content li {
-  list-style-type: none; 
-  line-height: 26px;
-  color: #444343;
-  margin-bottom: 8px;
+    list-style-type: none;
+    line-height: 26px;
+    color: #444343;
+    margin-bottom: 8px;
 }
 
 .year-content li::before {
-  content: '✔';
-  color: green; 
-  margin-right: 8px;
+    content: '✔';
+    color: green;
+    margin-right: 8px;
 }
 
+.my-plan {
+    width: 71%;
+    max-width: 1141px;
+    margin: 0 auto;
+    text-align: center;
+}
+.my-plan .heading h2 {
+    color: #151414;
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 57.5px;
+}
+.card-continer{
+    display: flex;
+    gap: 86px;
 
+}
+.card img{
+    margin-bottom: 24px;
+}
+.card h3{
+    color: #151414;
+    font-size: 30px;
+    font-weight:bold ;
+    margin-bottom: 16px;
+}
+.card p{
+    color: #737272;
+    font-size: 25px;
+}
